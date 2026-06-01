@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# env files
+.env
+.env.local
+.env*.local
+
+# Vercel
+.vercel/
+
+# auto-generated
+next-env.d.ts
+
+# misc
+.DS_Store
+*.pem
+tsconfig.tsbuildinfo
+
+# presentation artifacts
+slides.html
+slides.pptx
+make_slides.py

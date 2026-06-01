@@ -87,6 +87,9 @@ export default function ResultsDashboard({
       {isComplete && selectedPair && (
         <div className="grid gap-5" style={{ gridTemplateColumns: '3fr 1fr' }}>
           <div className="p-6 bg-surface border border-border rounded-xl">
+            <p className="text-[10px] font-semibold uppercase tracking-widest text-muted mb-4">
+              Framing Maps
+            </p>
             <div className="grid grid-cols-2 gap-6" style={{ minHeight: 300 }}>
               <div className="flex flex-col">
                 <FramingScatter

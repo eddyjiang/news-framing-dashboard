@@ -73,12 +73,6 @@ export default function FramingScatter({ results, models, selectedPair, onSelect
 
   return (
     <div className="flex flex-col flex-1 min-h-0">
-      <div className="mb-1 flex-shrink-0">
-        <p className="text-[10px] font-semibold uppercase tracking-widest text-muted">
-          Framing Maps
-        </p>
-      </div>
-
       <div className="flex-1 min-h-0" style={{ minHeight: 220 }}>
       <ResponsiveContainer width="100%" height="100%">
         <ScatterChart margin={{ top: 20, right: 20, bottom: 40, left: 55 }}>
